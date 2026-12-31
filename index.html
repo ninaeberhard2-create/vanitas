@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="description" content="Bau dir ein Stillleben und lass es deuten.">
+<meta property="og:title" content="26 als Stillleben"><meta property="og:description" content="Bau dir ein Stillleben und lass es deuten."><meta property="og:type" content="website"><meta property="og:url" content="https://ninaeberhard2-create.github.io/vanitas/"><meta property="og:image" content="https://ninaeberhard2-create.github.io/vanitas/vorschau.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<title>26 als Stillleben</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Jost;font-weight:400;font-display:swap;src:url(schrift/jost-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Jost;font-weight:500;font-display:swap;src:url(schrift/jost-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Jost;font-weight:700;font-display:swap;src:url(schrift/jost-latin-700-normal.woff2) format('woff2')}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--w,#f7a8c4);transition:background-color .35s}
+body{margin:0;color-scheme:light;color:#17171c;font:18px/1.45 Jost,system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(30px,10.4vw,72px);line-height:.98;margin:0 0 10px;font-weight:700}
+p{margin:0 0 12px}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;min-height:46px;border-radius:0}
+:focus-visible{outline:3px solid #17171c;outline-offset:2px}
+#bild :focus-visible{outline-color:#fff}
+header,#schild{padding:22px 16px}
+header{padding-bottom:0}
+header p{max-width:46ch;margin:0}
+#bild{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#bild g[tabindex]{cursor:grab;touch-action:none;outline-offset:-4px}
+.rauch{animation:r 4s ease-in-out infinite alternate;transform-origin:75px 44px}
+@keyframes r{from{transform:skewX(-7deg)}to{transform:skewX(7deg)}}
+#tisch{background:#1f49d6;color:#fff;padding:0 16px 18px}
+#leiste{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:4px 0 12px}
+#leiste button{border:0;background:#1a3db3;padding:7px 2px;font-size:13px;line-height:1.1;display:flex;flex-direction:column;align-items:center;gap:6px}
+#leiste svg{width:62px;max-width:100%;height:48px;pointer-events:none}
+#leiste [aria-pressed=true]{background:var(--w);color:#17171c}
+#hinweis{font-size:16px;margin:0 0 10px}
+#hinweis:empty{display:none}
+.kn{display:flex;flex-wrap:wrap;gap:10px}.kn button{border:2px solid;background:none;padding:9px 20px;font-weight:700}#fertig,#aendern{background:#17171c;color:#fff;border-color:#17171c}#fertig:disabled{opacity:.45;cursor:default}#tisch .kn{position:sticky;bottom:0;background:#1f49d6;padding:10px 0 14px;margin-bottom:-18px}
+#schild .kn{margin:22px 0 12px}#titel{outline:0}
+[hidden]{display:none!important}
+#buehne{background:linear-gradient(transparent 47.47%,#1f49d6 0)}#bild{max-width:900px;margin:auto}
+#schild h2{font-size:clamp(31px,8.6vw,50px);line-height:1.03;font-weight:700;margin:0 0 10px;text-wrap:balance}
+#art{font-size:16px;margin-bottom:20px}
+#text p{font-size:20px;line-height:1.36;max-width:34em}
+#wunsch{font-size:clamp(23px,6.2vw,30px);line-height:1.18;font-weight:700;margin:24px 0 8px;text-wrap:balance}
+#kop{background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:4px;font-size:16px;text-align:left}#zeig{border:0;padding:14px;width:min(480px,94vw);max-height:92vh;background:#fff;color:#17171c;overflow-y:auto}#zeig::backdrop{background:#17171cd9}#meld{font-size:17px;font-weight:500;margin:0 0 10px}#zeig .kn{margin:0 0 12px}#zeig .kn button{padding:7px 14px;font-size:16px}#fertigbild{display:block;width:100%;height:auto;-webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto}
+.da h1{font-size:24px;margin:0}.da header{padding-top:12px}.da #schild{padding-top:14px}
+@media(max-width:899px){.da #titel{font-size:calc(33px*var(--f,1));margin-bottom:6px}.da #art{font-size:max(13px,calc(16px*var(--f,1)));line-height:1.3;margin-bottom:calc(15px*var(--f,1))}.da #text p{font-size:calc(20px*var(--f,1));line-height:1.3;margin-bottom:calc(10px*var(--f,1))}.da #wunsch{font-size:calc(25px*var(--f,1));margin:calc(17px*var(--f,1)) 0 14px}}
+@media(min-width:900px){header{padding:30px 28px 0}#bild{max-width:min(900px,74vh)}#tisch{padding-inline:28px}#leiste{grid-template-columns:repeat(12,minmax(0,1fr))}body.da{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);min-height:100vh}.da #links{display:flex;flex-direction:column;background:linear-gradient(var(--w) 50%,#1f49d6 0)}.da header{background:var(--w)}.da #buehne{background-color:var(--w)}.da #bild{max-width:none}.da #links::after{content:"";flex:1;background:#1f49d6}#schild{background:#fff;padding:48px 36px}#schild h2{font-size:clamp(32px,3.5vw,50px)}#wunsch{font-size:27px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="links"><header><h1>26 als Stillleben</h1>
+<p id="intro">Bau dir ein Stillleben aus bis zu vier Dingen und schieb sie zurecht. Wenn alles steht, lass das Bild deuten.</p></header>
+<div id="buehne"><svg id="bild" viewBox="0 45 360 257" role="group" aria-label="Stillleben auf einem blauen Tisch"></svg></div>
+<div id="tisch"><div id="leiste" role="group" aria-label="Dinge für den Tisch"></div><p id="hinweis" role="status"></p><div class="kn"><button id="fertig">Bild deuten</button><button id="neu">Zufall</button></div></div></div>
+<div id="schild" hidden><div><h2 id="titel" tabindex="-1"></h2><p id="art"></p><div id="text"></div><p id="wunsch"></p></div><div class="kn"><button id="aendern">Ändern</button><button id="leer">Neu anfangen</button></div><button id="kop">Als Bild teilen</button><dialog id="zeig" aria-label="Fertiges Bild"><p id="meld" role="status"></p><div class="kn"><button id="senden" hidden>Teilen</button><button id="laden" hidden>Herunterladen</button><button id="zu">Schließen</button></div><img id="fertigbild" alt=""></dialog></div>
+<script>
+{
+const $=i=>document.getElementById(i);
+/* Name, Artikel nom/gen/dat/akk, Wunsch, allein, Trefferfläche [x,y,b,h] im Bild 190x160 */
+const m=(n,g='s')=>['der '+n,'des '+n+g,'dem '+n,'den '+n],f=n=>['die '+n,'der '+n,'der '+n,'die '+n];
+const O={
+S:['Schädel',m('Schädel'),'einen klaren Kopf','Nur ein Schädel. Das ist entweder sehr tiefsinnig oder sehr aufgeräumt.',[30,24,94,113]],
+U:['Sanduhr',f('Sanduhr'),'Zeit, die niemand misst','Allein auf dem Tisch hat die Sanduhr alle Zeit der Welt. Ungefähr drei Minuten.',[42,20,68,126]],
+B:['Seifenblase',f('Seifenblase'),'etwas Leichtes, das länger hält als erwartet','Ein ganzes Gemälde für eine Seifenblase. Sie ist gerührt und versucht, dabei nicht zu platzen.',[37,18,76,78]],
+K:['Kerze',f('Kerze'),'Licht, sobald es dunkel wird','Die Kerze war für die Stimmung zuständig. Man sieht, wie die Stimmung war.',[32,24,96,122]],
+Z:['Zitrone',f('Zitrone'),'Saures höchstens im Tee','Die Zitrone hat sich für dieses Porträt halb ausgezogen. Das ist im Stillleben üblich.',[26,70,128,70]],
+T:['Tulpe',f('Tulpe'),'den Mut, auch mal den Kopf hängen zu lassen','Die Tulpe verbeugt sich. Es war ein langer Auftritt.',[36,30,102,107]],
+P:['Korrektur\u00adstapel',m('Korrekturstapel'),'Stapel, die über Nacht kleiner werden','Der Stapel ist allein auf dem Tisch. Niemand hat sich freiwillig dazugestellt.',[20,32,106,106]],
+C:['Kalter Kaffee',m('Kaffee'),'Kaffee, der heiß getrunken wird','Der Kaffee ist kalt, aber er hat jetzt seinen eigenen Rahmen. Das können wenige Kaffees sagen.',[42,72,80,65]],
+N:['Harter Pinsel',m('Pinsel'),'Pinsel, die sauber zurückkommen','Der Pinsel steht von allein. Das ist kein gutes Zeichen.',[40,4,70,133]],
+L:['Offener Klebestift',m('Klebestift'),'Kappen, die bleiben, wo sie hingehören','Gesucht wird: eine Kappe. Zuletzt gesehen im September.',[48,40,60,106]],
+H:['Handy, 1 %',['das Handy','des Handys','dem Handy','das Handy'],'volle Akkus bei leerem Postfach','Ein Prozent. Mehr Vanitas war nie.',[42,30,66,116]],
+E:['Letzter Zimtstern',m('Zimtstern'),'immer noch einen letzten Zimtstern','Der letzte Zimtstern. Alle haben ihn gesehen, alle haben höflich abgelehnt, einer hat abgebissen.',[20,40,110,98]]};
+const G={"S": "<path d=\"M33 78C33 44 52 27 77 27C102 27 121 44 121 78C121 93 113 100 106 104V118H48V104C41 100 33 93 33 78Z\" fill=\"#ffffff\" /><path d=\"M77 27C102 27 121 44 121 78C121 93 113 100 106 104V118H92C102 96 104 50 77 27Z\" fill=\"#d3cde0\" /><path d=\"M52 115H102V135H52Z\" fill=\"#ffffff\" /><path d=\"M91 115H102V135H91Z\" fill=\"#d3cde0\" /><path d=\"M62 120V135M72 120V135M82 120V135M92 120V135\" fill=\"none\" stroke=\"#17171c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"59\" cy=\"80\" r=\"13\" fill=\"#17171c\"/><circle cx=\"95\" cy=\"80\" r=\"13\" fill=\"#17171c\"/><path d=\"M77 91L69 106H85Z\" fill=\"#17171c\" />", "U": "<path d=\"M50 32H100C100 58 80 68 80 78C80 88 100 98 100 125H50C50 98 70 88 70 78C70 68 50 58 50 32Z\" fill=\"#ffffff\" /><path d=\"M88 32H100C100 58 80 68 80 78C80 88 100 98 100 125H88C88 100 77 90 77 78C77 66 88 56 88 32Z\" fill=\"#d3cde0\" /><path d=\"M55 48H95C91 62 77 67 75.5 78H74.5C73 67 59 62 55 48Z\" fill=\"#ffd21f\" /><path d=\"M52 125C54 112 66 104 75 100C84 104 96 112 98 125Z\" fill=\"#ffd21f\" /><path d=\"M75 76V102\" fill=\"none\" stroke=\"#ffd21f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M42 22H108V33H42ZM42 124H108V135H42Z\" fill=\"#17171c\" />", "B": "<circle cx=\"75\" cy=\"57\" r=\"37\" fill=\"#fff\" fill-opacity=\".28\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M50 50A27 27 0 0 1 68 32\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M100 66A27 27 0 0 1 84 82\" fill=\"none\" stroke=\"#f7a8c4\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M103 52A29 29 0 0 0 98 40\" fill=\"none\" stroke=\"#ffd21f\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />", "K": "<path d=\"M62 52C62 46 70 50 75 48C81 46 88 48 88 54V116H62Z\" fill=\"#ffffff\" /><path d=\"M77 48C82 46 88 48 88 54V116H77Z\" fill=\"#d3cde0\" /><path d=\"M62 58H69V78A3.5 3.5 0 0 1 62 78Z\" fill=\"#d3cde0\" /><path d=\"M75 48V40\" fill=\"none\" stroke=\"#17171c\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"120\" cy=\"120\" r=\"9\" fill=\"none\" stroke=\"#ff8a1f\" stroke-width=\"6\"/><path d=\"M54 106H96V122H54Z\" fill=\"#ff8a1f\" /><path d=\"M34 121H116L107 135H43Z\" fill=\"#ff8a1f\" /><path d=\"M82 106H96V121H116L107 135H82Z\" fill=\"#d9640a\" />", "Z": "<circle cx=\"66\" cy=\"104\" r=\"31\" fill=\"#ffd21f\"/><path d=\"M38 92C30 92 28 98 30 106C31 112 35 114 38 114Z\" fill=\"#ffd21f\" /><circle cx=\"66\" cy=\"104\" r=\"26\" fill=\"#ffffff\"/><path d=\"M66 104L87.8 106.9A22 22 0 0 1 83.4 117.5Z\" fill=\"#ffd21f\" /><path d=\"M66 104L79.4 121.4A22 22 0 0 1 68.8 125.8Z\" fill=\"#ffd21f\" /><path d=\"M66 104L63.1 125.8A22 22 0 0 1 52.5 121.4Z\" fill=\"#ffd21f\" /><path d=\"M66 104L48.6 117.4A22 22 0 0 1 44.2 106.8Z\" fill=\"#ffd21f\" /><path d=\"M66 104L44.2 101.1A22 22 0 0 1 48.6 90.5Z\" fill=\"#ffd21f\" /><path d=\"M66 104L52.6 86.6A22 22 0 0 1 63.2 82.2Z\" fill=\"#ffd21f\" /><path d=\"M66 104L68.9 82.2A22 22 0 0 1 79.5 86.6Z\" fill=\"#ffd21f\" /><path d=\"M66 104L83.4 90.6A22 22 0 0 1 87.8 101.2Z\" fill=\"#ffd21f\" /><path d=\"M94 126C112 134 142 134 146 118C149 104 128 98 118 106C110 113 118 122 127 119\" fill=\"none\" stroke=\"#ffd21f\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M97 123.5C113 130 138 130 142 118\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />", "T": "<path d=\"M74 92C70 50 82 34 104 42\" fill=\"none\" stroke=\"#0f8f6b\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M72 90C52 82 38 62 40 44C60 50 74 68 76 90Z\" fill=\"#0f8f6b\" /><path d=\"M76 92C80 76 92 68 104 70C104 84 92 94 78 96Z\" fill=\"#0a6b50\" /><g transform=\"rotate(24 108 50)\"><path d=\"M94 46C98 38 118 38 122 46C128 60 124 74 122 84L113 74L108 86L103 74L94 84C92 74 88 60 94 46Z\" fill=\"#e2231a\" /><path d=\"M108 40C116 39 120 42 122 46C128 60 124 74 122 84L113 74L108 86Z\" fill=\"#a8120c\" /></g><path d=\"M64 88H88L84 98C100 104 102 126 90 135H62C50 126 52 104 68 98Z\" fill=\"#ffffff\" /><path d=\"M78 88H88L84 98C100 104 102 126 90 135H78Z\" fill=\"#d3cde0\" /><path d=\"M54.5 112H98V119H55Z\" fill=\"#17171c\" />", "P": "<path d=\"M28 124.5h92v10.5h-92Z\" fill=\"#ffd21f\" /><path d=\"M94 127.5h26v4.5h-26Z\" fill=\"#ffffff\" /><path d=\"M24 114.0h96v10.5h-96Z\" fill=\"#e2231a\" /><path d=\"M94 117.0h26v4.5h-26Z\" fill=\"#ffffff\" /><path d=\"M31 103.5h90v10.5h-90Z\" fill=\"#ffffff\" /><path d=\"M95 106.5h26v4.5h-26Z\" fill=\"#d3cde0\" /><path d=\"M26 93.0h94v10.5h-94Z\" fill=\"#17171c\" /><path d=\"M94 96.0h26v4.5h-26Z\" fill=\"#ffffff\" /><path d=\"M33 82.5h88v10.5h-88Z\" fill=\"#f7a8c4\" /><path d=\"M95 85.5h26v4.5h-26Z\" fill=\"#ffffff\" /><path d=\"M25 72.0h95v10.5h-95Z\" fill=\"#0f8f6b\" /><path d=\"M94 75.0h26v4.5h-26Z\" fill=\"#ffffff\" /><path d=\"M30 61.5h90v10.5h-90Z\" fill=\"#ff8a1f\" /><path d=\"M94 64.5h26v4.5h-26Z\" fill=\"#ffffff\" /><path d=\"M27 51.0h92v10.5h-92Z\" fill=\"#e2231a\" /><path d=\"M93 54.0h26v4.5h-26Z\" fill=\"#ffffff\" /><path d=\"M34 51L44 41H122L114 51Z\" fill=\"#ffffff\" /><path d=\"M48 47H84\" fill=\"none\" stroke=\"#17171c\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M94 45L99 49L112 34\" fill=\"none\" stroke=\"#e2231a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />", "C": "<path d=\"M98 92H106A13 13 0 0 1 106 119H98\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M46 76H102V118C102 128 95 135 85 135H63C53 135 46 128 46 118Z\" fill=\"#ffffff\" /><path d=\"M88 76H102V118C102 128 95 135 85 135H80C86 130 88 124 88 116Z\" fill=\"#d3cde0\" /><path d=\"M46 76H102V84H46Z\" fill=\"#17171c\" /><path d=\"M54 84H61V96A3.5 3.5 0 0 1 54 96Z\" fill=\"#17171c\" /><path d=\"M75 96V124M63 103L87 117M87 103L63 117M75 101L71 97M75 101L79 97M75 119L71 123M75 119L79 123\" fill=\"none\" stroke=\"#1f49d6\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />", "N": "<path d=\"M75 6C80 6 80 20 82 40C84 54 84 66 83 76H67C66 66 66 54 68 40C70 20 70 6 75 6Z\" fill=\"#ff8a1f\" /><path d=\"M75 6C80 6 80 20 82 40C84 54 84 66 83 76H76C78 50 78 24 75 6Z\" fill=\"#d9640a\" /><circle cx=\"72\" cy=\"46\" r=\"3\" fill=\"#ffffff\"/><circle cx=\"76\" cy=\"60\" r=\"2.5\" fill=\"#ffffff\"/><path d=\"M65 75H85V94H65Z\" fill=\"#ffffff\" /><path d=\"M77 75H85V94H77Z\" fill=\"#d3cde0\" /><path d=\"M65 84.5H85\" fill=\"none\" stroke=\"#17171c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M65 94H85C88 108 98 122 108 135L97 130L92 135L84 129L77 135L69 129L61 135L55 130L43 135C54 122 62 108 65 94Z\" fill=\"#f7a8c4\" /><path d=\"M78 94H85C88 108 98 122 108 135L97 130L92 135L84 129Z\" fill=\"#e0709a\" /><path d=\"M70 102L62 121M76 102L77 121\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />", "L": "<path d=\"M61 56L89 43V66H61Z\" fill=\"#ffffff\" /><path d=\"M79 47.600L89 43V66H79Z\" fill=\"#d3cde0\" /><path d=\"M68 53L72 58L69 63\" fill=\"none\" stroke=\"#17171c\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M55 65H95V120H55Z\" fill=\"#ffd21f\" /><path d=\"M82 65H95V120H82Z\" fill=\"#e0a800\" /><path d=\"M55 78H95V108H55Z\" fill=\"#e2231a\" /><path d=\"M66 86L82 100M82 86L66 100\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M50 118H100V135H50Z\" fill=\"#17171c\" />", "H": "<g transform=\"rotate(-4 75 135)\"><rect x=\"45\" y=\"34\" width=\"60\" height=\"101\" rx=\"8\" fill=\"#17171c\"/><rect x=\"58\" y=\"58\" width=\"31\" height=\"17\" rx=\"3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"M91 63H94V70H91Z\" fill=\"#ffffff\" /><path d=\"M61.5 61.5H66V71.5H61.5Z\" fill=\"#e2231a\" /><text x=\"75\" y=\"95\" text-anchor=\"middle\" font-family=\"Jost,Arial,sans-serif\" font-weight=\"700\" font-size=\"17\" fill=\"#fff\">1 %</text><path d=\"M105 122L88 114L80 118M88 114L86 103M88 114L92 128\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g>", "E": "<path d=\"M75.0 47.0L84.9 60.0L89 60A7 7 0 0 0 89 71A7 7 0 0 0 98 77L99.0 74.1L112.0 84.0L99.0 93.9L101.2 110.2L84.9 108.0L75.0 121.0L65.1 108.0L48.8 110.2L51.0 93.9L38.0 84.0L51.0 74.1L48.8 57.8L65.1 60.0Z\" fill=\"#b5561d\" stroke=\"#b5561d\" stroke-width=\"6\" stroke-linejoin=\"round\"/><g transform=\"translate(75 84) scale(.80) translate(-75 -84)\"><path d=\"M75.0 47.0L84.9 60.0L89 60A7 7 0 0 0 89 71A7 7 0 0 0 98 77L99.0 74.1L112.0 84.0L99.0 93.9L101.2 110.2L84.9 108.0L75.0 121.0L65.1 108.0L48.8 110.2L51.0 93.9L38.0 84.0L51.0 74.1L48.8 57.8L65.1 60.0Z\" fill=\"#ffffff\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><path d=\"M22 122H128L114 135H36Z\" fill=\"#17171c\" /><circle cx=\"118\" cy=\"117\" r=\"3.5\" fill=\"#b5561d\"/><circle cx=\"108\" cy=\"119\" r=\"2.2\" fill=\"#b5561d\"/>"};
+const SW={"S": "<path d=\"M46 135H104L150 119H92Z\" fill=\"#1536a3\" />", "U": "<path d=\"M42 135H108L154 119H88Z\" fill=\"#1536a3\" />", "B": "<ellipse cx=\"96\" cy=\"136\" rx=\"26\" ry=\"5\" fill=\"#1536a3\"/>", "K": "<path d=\"M43 135H107L153 119H89Z\" fill=\"#1536a3\" />", "Z": "<path d=\"M44 135H92L138 119H90Z\" fill=\"#1536a3\" />", "T": "<path d=\"M58 135H94L140 119H104Z\" fill=\"#1536a3\" />", "P": "<path d=\"M27 135H120L166 119H73Z\" fill=\"#1536a3\" />", "C": "<path d=\"M54 135H98L144 119H100Z\" fill=\"#1536a3\" />", "N": "<path d=\"M46 135H106L152 119H92Z\" fill=\"#1536a3\" />", "L": "<path d=\"M50 135H100L146 119H96Z\" fill=\"#1536a3\" />", "H": "<path d=\"M47 135H103L149 119H93Z\" fill=\"#1536a3\" />", "E": "<path d=\"M36 135H114L160 119H82Z\" fill=\"#1536a3\" />"};
+const WA={"S": "#f7a8c4", "U": "#aee3f5", "B": "#ff9d7a", "K": "#c9b6ee", "Z": "#f7a8c4", "T": "#aee3f5", "P": "#b9d84a", "C": "#ff9d7a", "N": "#aee3f5", "L": "#c9b6ee", "H": "#b9d84a", "E": "#8fd6bd"};
+/* Ein eigener Satz für jedes Paar */
+const D={
+SU:'Schädel und Sanduhr stehen seit vierhundert Jahren gemeinsam auf Tischen. Sie haben sich nichts mehr zu sagen.',
+SB:'Die Seifenblase hält sich für unsterblich. Der Schädel ist zu höflich, um etwas zu sagen.',
+SK:'Die Kerze ist aus, und der Schädel grinst, als wäre er es nicht gewesen.',
+SZ:'Der Schädel hat keine Lippen und verzieht trotzdem das Gesicht. Das ist die Zitrone.',
+ST:'Die Tulpe lässt den Kopf hängen. Der Schädel findet, sie solle froh sein, dass er noch dran ist.',
+SP:'Der Schädel wollte nur schnell ein Heft korrigieren. Man sieht, wohin das führt.',
+SC:'Der Schädel wartet, dass der Kaffee abkühlt. Er hat es damit etwas übertrieben.',
+SN:'Sein oder nicht sein, fragt der Schädel. Der Pinsel hat sich längst entschieden.',
+SL:'Dem Schädel fehlt der Unterkiefer. Der Klebestift bedauert, dafür sei er nicht zugelassen.',
+SH:'Das Handy meldet: Gesicht nicht erkannt. Der Schädel nimmt das persönlich.',
+SE:'Der Schädel behauptet, der Biss im Zimtstern sei nicht von ihm. Das Gebiss sagt etwas anderes.',
+UB:'Die Sanduhr stoppt, wie lange die Seifenblase hält. Beide finden das Verfahren unfair.',
+UK:'Sanduhr und Kerze streiten, wer die genauere Uhr ist. Die Kerze hat soeben aufgegeben.',
+UZ:'Drei Minuten, sagt die Sanduhr. Die Zitrone weist darauf hin, dass sie kein Ei ist.',
+UT:'Die Tulpe hält noch genau eine Umdrehung durch. Niemand traut sich, die Sanduhr anzufassen.',
+UP:'Die Sanduhr läuft, der Stapel nicht. So sieht Stillstand mit Zeitdruck aus.',
+UC:'Als die Sanduhr umgedreht wurde, war der Kaffee heiß. Seitdem sprechen die beiden nicht mehr darüber.',
+UN:'Der Pinsel sollte nur kurz einweichen. Die Sanduhr möchte dazu keine Aussage machen.',
+UL:'Die Sanduhr verliert oben, was sie unten gewinnt. Der Klebestift verliert einfach nur.',
+UH:'Das Handy weiß die Uhrzeit auf die Sekunde genau. Die Sanduhr hat dafür mehr als ein Prozent.',
+UE:'Der Zimtstern hat noch zwei Minuten. Die Sanduhr meint es gut und rieselt langsamer.',
+BK:'Die Seifenblase spiegelt noch die Flamme der Kerze. Für eine Seifenblase ist das erstaunlich nostalgisch.',
+BZ:'Zitronenduft und Seife: Streng genommen ist das kein Stillleben, sondern ein Abwasch.',
+BT:'Tulpen waren einmal ein Vermögen wert, dann platzte die Blase. Diese hier beteuert ihre Unschuld.',
+BP:'Die Seifenblase schwebt neben dem Stapel. Sie nennt es Überblick, er nennt es Arbeitsverweigerung.',
+BC:'Auf dem Kaffee war einmal Schaum. Die Seifenblase ist das, was davon Karriere gemacht hat.',
+BN:'Die Seifenblase stammt vom Auswaschen, behauptet der Pinsel. Alles spricht dagegen.',
+BL:'Der Klebestift würde die Seifenblase gern festhalten. Es ist die traurigste Liebesgeschichte der Kunst.',
+BH:'Das Handy hat die Seifenblase fotografiert. Auf dem Foto ist sehr schön der Tisch zu sehen.',
+BE:'Die Seifenblase ist außen schillernd und innen leer. Der Zimtstern hält sie für eine Influencerin.',
+KZ:'Seit die Kerze aus ist, leuchtet nur noch die Zitrone. Die Kerze nennt das unkollegial.',
+KT:'Die Kerze raucht, die Tulpe wendet sich ab. Mehr Protest gibt der Stängel nicht her.',
+KP:'Beim dritten Heft ging der Kerze das Licht aus. Der Stapel spricht von einem Muster.',
+KC:'Kerze aus, Kaffee kalt. Caravaggio hätte hier wenigstens jemanden dramatisch hereinkommen lassen.',
+KN:'Georges de La Tour brauchte nur eine Kerze und einen Pinsel. Allerdings eine brennende und einen weichen.',
+KL:'Kerze und Klebestift wurden im Halbdunkel schon einmal verwechselt. Die Bastelarbeit riecht seitdem festlich.',
+KH:'Als die Kerze erlosch, sprang die Taschenlampe vom Handy ein. So endete das Chiaroscuro.',
+KE:'Kerze und Zimtstern stammen beide vom ersten Advent. Angebrannt wurde nur eine, angebissen nur einer.',
+ZT:'Die Zitrone zeigt alles, die Tulpe verbirgt ihr Gesicht. Im Barock hieß das ausgewogene Komposition.',
+ZP:'Die Zitrone war süß, bis sie das erste Heft gelesen hat.',
+ZC:'Niemand trinkt Kaffee mit Zitrone. Der Kaffee hofft, dass das so bleibt.',
+ZN:'Die Zitrone wurde mit allergrößter Feinheit gemalt. Nicht mit diesem Pinsel.',
+ZL:'Die Zitrone hat ihre Schale verloren, der Klebestift seine Kappe. Sie trocknen jetzt solidarisch.',
+ZH:'Die Zitrone hat siebzehn Stunden für ihr Porträt stillgehalten. Das Handy hätte eine Sekunde gebraucht und dann gefragt, ob der Speicher gelöscht werden soll.',
+ZE:'Der Zimtstern trägt Zuckerguss, die Zitrone trägt es mit Fassung.',
+TP:'Die Tulpe hat sich nur kurz über die Hefte gebeugt und ist so geblieben.',
+TC:'Jemand hat die Tulpe mit Kaffee gegossen. Das erklärt ihre Haltung und den fehlenden Schluck.',
+TN:'Heute früh stand die Tulpe noch aufrecht. Dann sah sie, was aus dem Pinsel geworden ist.',
+TL:'Man hat versucht, den Stängel zu kleben. Der Klebestift bittet, davon nichts zu erzählen.',
+TH:'Die Pflanzen-App sagt: zu 94 Prozent eine Tulpe. Die Tulpe möchte wissen, was mit den anderen sechs ist.',
+TE:'1637 bekam man für eine Tulpe angeblich ein Haus. Für den Zimtstern bekommt man immerhin sofort Gesellschaft.',
+PC:'Der Kaffee hat auf dem obersten Heft einen Ring hinterlassen. Er gilt inzwischen als Signatur.',
+PN:'Der Pinsel wurde nicht ausgewaschen, der Stapel nicht angefangen. Man versteht sich.',
+PL:'Der Klebestift hält angeblich alles zusammen. Der Stapel lässt es darauf ankommen.',
+PH:'Das Handy liegt in Reichweite, der Stapel auch. Die Kunstgeschichte kennt den Ausgang dieses Duells.',
+PE:'Ein Zimtstern pro korrigiertem Heft, so war es abgemacht. Die Zimtsterne sind alle, die Hefte sind es nicht.',
+CN:'Einmal wurde der Pinsel im Kaffee ausgewaschen. Zweimal wurde danach daraus getrunken.',
+CL:'Morgens Kaffee, mittags Klebstoff: Irgendetwas muss den Tag ja zusammenhalten.',
+CH:'Das Handy hat den Kaffee fotografiert, als er heiß war. Danach hatte niemand mehr Zeit für ihn.',
+CE:'Der Zimtstern fürchtet das Eintunken. Der Kaffee verspricht, es werde zumindest nicht heiß.',
+NL:'Der Pinsel ist hart, der Klebestift trocken. Was hier noch haftet, ist die Schuldfrage.',
+NH:'Das Handy kennt zwölf Videos zur Pinselpflege. Der Pinsel kennt keines davon.',
+NE:'Der Pinsel ist hart, der Zimtstern ist härter. Gemalt hat man schon mit beidem.',
+LH:'Das Handy verbindet Menschen auf der ganzen Welt. Der Klebestift verbindet Papier, aber das zuverlässiger.',
+LE:'Ein Stück vom Zimtstern fehlt. Der Klebestift steht bereit, niemand traut sich zu fragen.',
+HE:'Das Handy hat noch ein Prozent, der Zimtstern noch sieben Zacken. Beide warten, wer zuerst schwach wird.'};
+const gr=s=>s[0].toUpperCase()+s.slice(1),a=(k,i)=>O[k][1][i];
+
+const TE=['Pixel auf Glas, Fingerabdrücke','Wischtechnik auf Display','Pixel auf Glas, Fingerabdrücke','Daumen auf Glas, mehrere Anläufe','Licht auf Netzhaut','Farbfläche auf Restakku','Mischtechnik, überwiegend Zufall'];
+const HK=['Kasseler Schule, große Pause','Meister der ungespülten Tasse','Werkstatt der fehlenden Kappen','Holländisch, aber aus Nordhessen','Umkreis der Fachschaft Kunst','Rembrandt zugeschrieben, von niemandem sonst','Unbekannter Meister, bekannte Ausrede','Nachfolger eines Vorgängers','Leihgabe aus dem Materialschrank'];
+const SCH=['Das Licht kommt von links, wie bei Vermeer. Hier ist es allerdings die Schreibtischlampe.','Röntgenaufnahmen zeigen darunter ein aufgeräumtes Stillleben.','Das Bild ist absichtlich flach, der Witz nicht immer.','Die Forschung ist sich einig, dass mehr geforscht werden sollte.','Im Audioguide wird an dieser Stelle nur geseufzt.','Eine Restaurierung wurde angeboten und dankend abgelehnt.','Bitte nicht berühren. Verschieben ist erlaubt.','Die Farben wurden gefragt und sind einverstanden.','Der Tisch wurde eigens für dieses Bild abgewischt.','Einen Rahmen gibt es nicht, das Budget war alle.','Auf der Rückseite steht: Bitte bis Freitag.','Ein zweiter Blick lohnt sich, ein dritter macht nervös.','Der Museumsshop führt das Motiv als Topflappen.','Kinder verstehen das Bild sofort, Gutachter nach Antrag.','Das Wachpersonal hat ausdrücklich darum gebeten, daneben sitzen zu dürfen.','Eine Deutung liegt vor, möchte aber anonym bleiben.','Das Bild wurde zweimal gestohlen und einmal zurückgebracht.'];
+const FR=[[92,232],[250,262],[190,218],[296,222],[60,270],[165,274]];
+let L=[],da=false,dr=null;try{const g=JSON.parse(localStorage.getItem('still26'));if(g&&Array.isArray(g.L)&&g.L.length<5&&g.L.every(o=>O[o.k]&&isFinite(o.x)&&isFinite(o.y))){L=g.L;da=!!g.da&&L.length>0}}catch{}
+const hs=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);h^=h>>>13;h=Math.imul(h,1540483477);return(h^h>>>15)>>>0};
+const paar=(x,y)=>D[x+y]||D[y+x],sc=y=>.93+(y-200)/80*.27,tr=o=>`translate(${o.x.toFixed(1)} ${o.y.toFixed(1)}) scale(${sc(o.y).toFixed(3)}) translate(-75 -135)`;
+const cl=o=>{o.y=Math.max(200,Math.min(282,o.y));const[x,,b]=O[o.k][4],s=sc(o.y);o.x=Math.max(6+(75-x)*s,Math.min(354-(x+b-75)*s,o.x))};
+const VO={S:'Blicke zieht er an, erwidern kann er sie nicht.',U:'Sie hat es eilig, das liegt in der Familie.',B:'Für Schüchternheit hat sie nicht die Zeit.',K:'Früher konnte sie sich selbst ins Licht rücken.',Z:'Eine kleine Aufschneiderin war sie schon immer.',T:'Den Kopf hält sie gesenkt, den Auftritt genießt sie trotzdem.',P:'Übersehen geht jetzt nicht mehr.',C:'Warmlaufen musste er sich dafür nicht.',N:'Zurückhaltung hat er nie gelernt, Auswaschen auch nicht.',L:'Ohne Kappe, aber mit Haftungsanspruch.',H:'Mit einem Prozent muss man sich beeilen.',E:'Für einen letzten Zimtstern ist das mutig.'};
+const vorn=k=>`${gr(a(k,0))} steht ganz vorn. ${VO[k]}`;
+/* Satz zur Komposition: die auffälligste Entscheidung beim Anordnen */
+const VD={S:'Er sieht ohnehin nicht viel.',U:'So merkt wenigstens niemand, wie spät es ist.',B:'Dabei ist sie durchsichtig und hätte das umgekehrt nie getan.',K:'Im Rampenlicht stand sie noch nie, jetzt erst recht nicht.',Z:'Sie ist sauer.',T:'Den Kopf hatte sie sowieso schon eingezogen.',P:'Das war vermutlich der Plan.',C:'Aus den Augen, aus dem Sinn: So ist er überhaupt erst kalt geworden.',N:'Irgendjemand schämt sich also doch.',L:'Nach der Kappe verschwindet nun auch der Rest.',H:'Es vibriert beleidigt, dann ist der Akku leer.',E:'Jemand wollte ihn wohl für später verstecken.'};
+const RD={S:'Weiter ist er mit dem Loslassen noch nicht.',U:'Wenn sie fällt, gilt die Zeit als angehalten.',B:'Sie könnte jederzeit gehen und lässt das auch alle spüren.',K:'Für die Stimmung ist ab hier niemand mehr zuständig.',Z:'Von dort rollt sie spätestens am Montag los.',T:'Sie wäre gern näher am Fenster, es gibt nur keines.',P:'Noch zwei Zentimeter, und das Problem löst sich von selbst.',C:'Er hofft, dass ihn von dort endlich jemand mitnimmt.',N:'Er war ohnehin nur geliehen.',L:'Er sucht dort noch die Kappe.',H:'Verstoßen wurde es nicht, es sucht nur Netz.',E:'Dort steht er sicher, bis jemand unauffällig vorbeikommt.'};
+function komposition(){
+ const n=L.length,w=(t,s)=>t[hs(s+L.map(o=>o.k).sort().join(''))%t.length];
+ const K=kasten();
+ const xs=[...K].sort((p,q)=>p.m-q.m),ys=[...K].sort((p,q)=>q.y-p.y),v=ys[0],N=k=>gr(a(k,0));
+ if(n===1)return v.y<215?`${N(v.k)} hält Abstand und wartet, bis man näher kommt.`:v.m<140||v.m>220?`Der Platz ${v.m<140?'rechts':'links'} daneben ist frei. Das ist entweder eine Einladung oder ein Statement.`:'Genau in der Mitte. Wer allein ist, darf das.';
+ let d=null;for(const p of K)for(const q of K)if(p.y>q.y){const f=Math.max(0,Math.min(p.r,q.r)-Math.max(p.l,q.l))*Math.max(0,Math.min(p.u,q.u)-Math.max(p.o,q.o))/q.f;if(f>.36&&(!d||f>d.f))d={p,q,f}}
+ if(d)return`${N(d.p.k)} verdeckt ${a(d.q.k,3)}. ${VD[d.q.k]}`;
+ if(n>2&&v.y-ys[1].y>=20)return vorn(v.k);
+ const sp=xs[n-1].r-xs[0].l,mi=(xs[n-1].r+xs[0].l)/2,ort=mi<150?'auf der linken Seite':mi>210?'auf der rechten Seite':'in der Mitte';
+ if(n>2&&sp<215||n===2&&sp<150)return w([`Alles drängt sich ${ort}. Der Rest des Tisches hat Pause.`,'So eng stehen Dinge sonst nur im Materialschrank.','Man rückt zusammen. Im Stillleben heißt das Komposition, im Bus nicht.'],'eng');
+ const li=xs[0].l<20?xs[0]:0,re=xs[n-1].r>340?xs[n-1]:0;
+ if(!!li!==!!re){const e=li||re;return`${N(e.k)} steht ganz am ${li?'linken':'rechten'} Rand. ${RD[e.k]}`}
+ if(n>2&&ys[0].y-ys[n-1].y<9)return w(['Alles steht brav in einer Reihe. Es fehlt nur noch die Anwesenheitsliste.','Aufgereiht wie beim Klassenfoto. Niemand hat geblinzelt.'],'reihe');
+ const st=xs.slice(1).map((q,i)=>q.y-xs[i].y);
+ if(n>2&&(st.every(z=>z>7)||st.every(z=>z<-7)))return w([`Eine saubere Diagonale führt den Blick nach vorn. Dort wartet ${a(v.k,0)}.`,'Die Dinge bilden eine Diagonale. Das ist entweder Rubens oder Zufall.'],'diag');
+ const b=ys[n-1];if(b.y<213&&ys[n-2].y-b.y>12)return w([`${N(b.k)} hält sich im Hintergrund. So fangen in der Kunstgeschichte viele Verdächtige an.`,`${N(b.k)} steht ganz hinten. Dort wird man seltener drangenommen.`],'hinten'+b.k);
+ if(Math.abs(v.m-180)<16)return w([`${N(v.k)} steht genau in der Mitte, als hätte jemand Renaissance gesagt.`,`${N(v.k)} nimmt die Mitte ein. Bescheidenheit war für dieses Bild nicht vorgesehen.`],'mitte'+v.k);
+ if(li&&re)return`${N(li.k)} hält den linken Rand, ${a(re.k,0)} den rechten. So kann wenigstens nichts herunterfallen.`;
+ return w(['Die Anordnung wirkt zufällig. Das hat vermutlich am längsten gedauert.','Niemand stört hier niemanden. Für ein Stillleben ist das beinahe harmonisch.','Es ist genug Platz für alle da. Im Barock hätte man noch einen Hummer dazugestellt.'],'sonst'+xs.map(q=>q.k).join(''))}
+const kasten=()=>L.map(o=>{const[x,y,b,h]=O[o.k][4],s=sc(o.y);return{k:o.k,y:o.y,l:o.x+(x+b*.06-75)*s,r:o.x+(x+b*.94-75)*s,o:o.y+(y+h*.04-135)*s,u:o.y}}).map(q=>({...q,m:(q.l+q.r)/2,f:(q.r-q.l)*(q.u-q.o)}));
+const AB={S:'Erst wollen alle ein Foto mit ihm, dann will niemand daneben stehen.',U:'Sie wartet, bis die anderen so weit sind. Zeit hat sie.',B:'Nähe war noch nie gut für sie.',K:'Seit sie aus ist, fragt niemand mehr, ob sie dazukommt.',Z:'Die anderen fanden ihren Humor zu ätzend.',T:'Sie schaut weg und hofft, dass jemand fragt.',P:'Alle haben ihn gesehen. Alle haben plötzlich etwas anderes zu tun.',C:'Mit ihm wird einfach niemand warm.',N:'Er gibt sich hart, das macht es nicht leichter.',L:'Ausgerechnet er findet keinen Anschluss.',H:'Es hat sich stummgeschaltet und wartet auf eine Einladung.',E:'Die anderen haben Abstand vereinbart, damit niemand schwach wird.'};
+/* Erst Gruppen erkennen, dann reden nur Dinge miteinander, die beieinander stehen */
+function deuten(){
+ const K=kasten().sort((p,q)=>p.m-q.m),n=K.length,v=[...K].sort((p,q)=>q.y-p.y)[0].k,N=k=>gr(a(k,0)),id=K.map(q=>q.k).join(''),w=(t,s)=>t[hs(s+id)%t.length];
+ const ZB='Ein zweiter Blick lohnt sich, ein dritter macht nervös.',zb=K.some(q=>q.k==='P')&&hs('zb'+id+v)%2===0,schluss=()=>zb?ZB:w(SCH,'s');
+ const ab=(p,q)=>Math.hypot(Math.max(0,p.l-q.r,q.l-p.r),Math.max(0,Math.abs(p.y-q.y)-30)),wen=k=>[...K].filter(q=>q.k!==k).sort((p,q)=>ab(p,K.find(o=>o.k===k))-ab(q,K.find(o=>o.k===k)))[0].k;
+ const gs=[];for(const q of K){const t=gs.filter(g=>g.some(p=>ab(p,q)<34));const neu=[q,...t.flat()].sort((p,r)=>p.m-r.m);t.forEach(g=>gs.splice(gs.indexOf(g),1));gs.push(neu)}
+ gs.sort((p,q)=>p[0].m-q[0].m);
+ const P=[],liste=g=>g.map(q=>a(q.k,0)).join(' und '),wu=(x,y)=>`${O[x][2]}${O[x][2].includes(',')?',':''} und ${y}`;
+ const reden=g=>g.slice(1).forEach((q,i)=>P.push(paar(g[i].k,q.k)));
+ const deckt=()=>{let d=null;for(const p of K)for(const q of K)if(p.y>q.y){const f=Math.max(0,Math.min(p.r,q.r)-Math.max(p.l,q.l))*Math.max(0,Math.min(p.u,q.u)-Math.max(p.o,q.o))/q.f;if(f>.36&&(!d||f>d.f))d={p:p.k,q:q.k,f}}return d},d=deckt();
+ let ti,wi;
+ if(n===1)return{ti:w([`${N(v)}, allein`,`Selbstbildnis ${a(v,1)}`,`Die Ruhe ${a(v,1)}`],'t'),P:[O[v][3],komposition(),schluss()],wi:`${O[v][2]}. Der Rest findet sich`};
+ const solo=gs.filter(g=>g.length===1).map(g=>g[0]);
+ if(n>2&&gs.length===2&&solo.length===1){const x=solo[0].k,G=gs.find(g=>g.length>1),f=[...G].sort((p,q)=>q.y-p.y)[0].k;
+  P.push(`${N(x)} steht abseits. ${AB[x]}`);reden(G);if(n===3&&d)P.push(`${N(d.p)} verdeckt ${a(d.q,3)}. ${VD[d.q]}`);else if(n===3&&x!==v&&K.every(q=>q.k===v||K.find(p=>p.k===v).y-q.y>=14))P.push(vorn(v));
+  ti=w([`Die Einsamkeit ${a(x,1)}`,`Gruppenbild ohne ${a(x,3)}`,`Die Verbannung ${a(x,1)}`,`${N(x)} verlässt die Gesellschaft`,`${N(f)} vermisst ${a(x,3)} kaum`,`${N(x)}, nicht eingeladen`],'t'+x);wi=wu(x,'gute Gesellschaft')}
+ else if(gs.length===1){const z=d&&(d.p===v)?d.q:wen(v);P.push(komposition());reden(K);if(n<3)P.push(schluss());
+  ti=d&&d.p===v?w([`Der Triumph ${a(v,1)} über ${a(z,3)}`,`${N(v)} drängt sich vor ${a(z,3)}`,`${N(v)}, ${a(z,3)} verdeckend`],'t'+v):w([`${N(v)} erscheint ${a(z,2)}`,`Allegorie ${a(v,1)}, gestört durch ${a(z,3)}`,`Die Unterweisung ${a(z,1)} durch ${a(v,3)}`,`Streitgespräch zwischen ${a(v,2)} und ${a(z,2)}`,`Die Versuchung ${a(v,1)} durch ${a(z,3)}`,`${N(v)} tröstet ${a(z,3)}`,`Die Ankunft ${a(v,1)} am Hofe ${a(z,1)}`,`Bildnis ${a(v,1)} mit ${a(z,2)} als Zeugen`],'t'+v);wi=wu(v,O[z][2])}
+ else if(n===2){const[x,y]=K.map(q=>q.k),z=v===x?y:x;
+  P.push(w([`Zwischen ${a(x,2)} und ${a(y,2)} klafft eine Lücke. In der Kunstgeschichte heißt so etwas Spannung, im Lehrerzimmer auch.`,`${N(x)} und ${a(y,0)} halten Abstand. Man grüßt sich, mehr aber nicht.`,`Der leere Platz zwischen ${a(x,2)} und ${a(y,2)} ist das ruhigste Motiv im Bild.`,`Zwischen ${a(x,2)} und ${a(y,2)} wäre noch Platz gewesen. Eingeladen wurde offenbar niemand.`],'l'));
+  const e=K[0].l<20?[K[0],'linken']:K[1].r>340?[K[1],'rechten']:0;if(e)P.push(`${N(e[0].k)} steht ganz am ${e[1]} Rand. ${RD[e[0].k]}`);P.push(schluss());
+  ti=w([`${N(v)}, ${a(z,3)} ignorierend`,`Die Flucht ${a(v,1)} vor ${a(z,2)}`,`Das Urteil ${a(v,1)} über ${a(z,3)}`,`${N(v)} und ${a(z,0)}, einander fremd`,`${N(v)} wartet auf ${a(z,3)}`],'t'+v);wi=wu(v,O[z][2])}
+ else{const z=wen(v);
+  if(gs.length===2){P.push(`Zwei Lager: links ${liste(gs[0])}, rechts ${liste(gs[1])}. Verhandelt wird noch.`);ti=w([`Der Friedensschluss zwischen ${a(gs[0][1].k,2)} und ${a(gs[1][0].k,2)}`,'Zwei Parteien an einem Tisch','Die Verhandlung'],'t')}
+  else{const G=gs.find(g=>g.length>1),allein=solo.map(q=>q.k).includes(v),yy=K.map(q=>q.y).sort((p,q)=>q-p),klar=yy[0]-yy[1]>=8,e=q=>q.l<20||q.r>340?`${N(q.k)} steht ganz am ${q.l<20?'linken':'rechten'} Rand. ${RD[q.k]}`:`${N(q.k)} bleibt für sich. ${AB[q.k]}`;
+   if(G){P.push(allein?(klar?vorn(v):e(K.find(q=>q.k===v))):`${gr(liste(G))} halten zusammen. Die anderen haben das zur Kenntnis genommen.`);
+    ti=allein?w([`${N(v)}, vor versammelter Gesellschaft`,`${N(v)} hält eine Rede`,`Der Auftritt ${a(v,1)}`,`${N(v)} tritt hervor`],'t'+v):w([`Das Bündnis ${a(G[0].k,1)} mit ${a(G[1].k,2)}`,`${N(G[0].k)} und ${a(G[1].k,0)}, unzertrennlich`],'t')}
+   else{P.push(w(['Alle stehen für sich. Ein Gruppenbild, bei dem niemand die Gruppe wollte.','Jedes Ding hat sein eigenes Revier. Der Tisch ist im Grunde ein Großraumbüro.'],'v'),klar?vorn(v):e(K.find(q=>q.k===v)));ti=w(['Gesellschaft mit Sicherheitsabstand','Gruppenbild ohne Gruppe',`${N(v)} hält eine Rede, niemand hört zu`],'t')}
+   gs.forEach(reden);solo.filter(q=>q.k!==v).forEach(q=>P.push(e(q)))}
+  if(gs.length===2)gs.forEach(reden);
+  wi=wu(v,O[z][2])}
+ if(zb&&!P.includes(ZB)&&P.length<4)P.push(ZB);
+ return{ti,P,wi}}
+function malen(){L.forEach(cl);const fo=document.activeElement?.dataset?.o;L.sort((p,q)=>p.y-q.y);
+ $('bild').innerHTML='<path d="M0 167H360V317H0Z" fill="#1f49d6"/>'+(L.length?'':'<text x="180" y="234" text-anchor="middle" font-family="Jost,Arial,sans-serif" font-weight="500" font-size="15" fill="#fff">Noch ist der Tisch leer.</text>')+L.map(o=>`<g data-s="${o.k}" transform="${tr(o)}">${SW[o.k]}</g>`).join('')+L.map(o=>{const[x,y,b,h]=O[o.k][4];return`<g data-o="${o.k}" ${da?`role="img" aria-label="${O[o.k][0]}"`:`tabindex="0" role="button" aria-label="${O[o.k][0]}, mit den Pfeiltasten verschieben"`} transform="${tr(o)}">${o.k==='K'?'<path class="rauch" d="M75 34C64 24 86 16 75 4C66-6 84-12 77-24" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>':''}${G[o.k]}<rect x="${x}" y="${y}" width="${b}" height="${h}" fill="transparent"/></g>`}).join('');
+ document.documentElement.style.setProperty('--w',L.length?WA[L[L.length-1].k]:'#aee3f5');
+ if(fo)$('bild').querySelector(`[data-o=${fo}]`)?.focus({preventScroll:true})}
+function lesen(){const n=L.length,xs=[...L].sort((p,q)=>p.x-q.x).map(o=>o.k),v=[...L].sort((p,q)=>q.y-p.y).map(o=>o.k),id=xs.join('')+'|'+v[0],h=hs(id);
+ $('leiste').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',xs.includes(b.dataset.k)));
+ $('hinweis').textContent=n>3?'Voll. Zum Wegnehmen nochmal antippen.':n===1?'Schieb es dahin, wo es hingehört.':n?'Vorn, hinten, am Rand: Der Platz zählt.':'';
+ $('fertig').disabled=!n;try{localStorage.setItem('still26',JSON.stringify({L,da}))}catch{}
+ if(!n){$('titel').textContent='Tisch, unbewohnt';$('art').textContent='Holz, 2027. Schenkung des Hausmeisters.';$('text').innerHTML='<p>Das radikalste Stillleben der Sammlung. Oder jemand hat endlich aufgeräumt.</p>';$('wunsch').textContent='Für 2027 wünsche ich dir ab und zu genau das: nichts.';return}
+ const b=deuten();
+ $('titel').textContent=b.ti;
+ $('art').textContent=`${HK[(h>>>9)%HK.length]}, 2026. ${TE[(h>>>15)%TE.length]}.`;
+ $('text').innerHTML=b.P.map(x=>`<p>${x}</p>`).join('');
+ $('wunsch').textContent=`Für 2027 wünsche ich dir ${b.wi}.`;
+}
+const neu=()=>{malen();lesen()},phase=(v,sp)=>{da=v;document.body.classList.toggle('da',v);$('schild').hidden=!v;$('tisch').hidden=$('intro').hidden=v;neu();passt();if(sp){scrollTo(0,0);v?$('titel').focus({preventScroll:true}):$('leiste').querySelector('button').focus({preventScroll:true})}};
+$('fertig').onclick=()=>phase(true,1);$('aendern').onclick=()=>phase(false,1);$('leer').onclick=()=>{L=[];phase(false,1)};
+$('leiste').innerHTML=Object.entries(O).map(([k,o])=>`<button data-k="${k}"><svg viewBox="${o[4].join(' ')}" aria-hidden="true">${G[k]}</svg>${o[0]}</button>`).join('');
+$('leiste').onclick=e=>{const k=e.target.closest('button')?.dataset.k;if(!k)return;
+ if(L.some(o=>o.k===k))L=L.filter(o=>o.k!==k);
+ else{if(L.length>3){$('hinweis').textContent='Der Tisch ist voll. Erst etwas loslassen, das ist bei Vanitas die eigentliche Übung.';return}
+  const w=p=>Math.min(999,...L.map(o=>Math.hypot(o.x-p[0],(o.y-p[1])*.8))),s=[...FR].sort((p,q)=>w(q)-w(p))[0];L.push({k,x:s[0],y:s[1]})}
+ neu()};
+$('neu').onclick=()=>{const alt=L.map(o=>o.k).sort().join('');let ks;do{ks=Object.keys(O).sort(()=>Math.random()-.5).slice(0,3+(Math.random()<.45))}while([...ks].sort().join('')===alt);
+ const X=ks.length===3?[80,180,276]:[62,142,222,300],Y=[214,238,264,226].sort(()=>Math.random()-.5);L=ks.map((k,i)=>({k,x:X[i]+Math.random()*14-7,y:Y[i]}));neu()};
+/* Ergebnis so skalieren, dass es auf einen Screenshot passt */
+const passt=()=>{const r=document.documentElement.style;let f=1;r.setProperty('--f',1);if(!da)return;while(f>.74&&$('wunsch').getBoundingClientRect().bottom+scrollY>innerHeight-10){f-=.02;r.setProperty('--f',f.toFixed(2))}};
+addEventListener('resize',passt);document.fonts?.ready.then(passt);
+const B=$('bild'),pt=e=>{const r=B.getBoundingClientRect();return[(e.clientX-r.left)/r.width*360,(e.clientY-r.top)/r.height*257+45]};
+B.addEventListener('touchstart',e=>{if(!da&&e.target.closest('[data-o]'))e.preventDefault()},{passive:false});
+B.addEventListener('pointerdown',e=>{const g=e.target.closest('[data-o]');if(!g||da)return;const o=L.find(l=>l.k===g.dataset.o),p=pt(e);dr={g,o,s:B.querySelector(`[data-s=${o.k}]`),dx:o.x-p[0],dy:o.y-p[1],m:0}});
+addEventListener('pointermove',e=>{if(!dr)return;const p=pt(e);dr.m=1;dr.o.x=p[0]+dr.dx;dr.o.y=p[1]+dr.dy;cl(dr.o);const t=tr(dr.o);dr.g.setAttribute('transform',t);dr.s.setAttribute('transform',t)});
+const los=()=>{if(dr){const w=dr.m;dr=null;if(w)neu()}};addEventListener('pointerup',los);addEventListener('pointercancel',los);
+B.addEventListener('keydown',e=>{const g=e.target.closest('[data-o]'),k={ArrowLeft:[-14,0],ArrowRight:[14,0],ArrowUp:[0,-9],ArrowDown:[0,9]}[e.key];if(!g||!k||da)return;e.preventDefault();const o=L.find(l=>l.k===g.dataset.o);o.x+=k[0];o.y+=k[1];cl(o);neu()});
+/* Fertiges Bild aus Stillleben und Text: gedrückt halten geht überall, Knöpfe nur, wo erlaubt */
+let datei=null;
+async function alsBild(){
+ await Promise.all(['700 80px Jost','400 40px Jost'].map(f=>document.fonts.load(f).catch(()=>{})));
+ const W=1080,R=60,wand=getComputedStyle(document.documentElement).getPropertyValue('--w').trim(),c=document.createElement('canvas'),x=c.getContext('2d'),B=W-2*R;
+ const um=(t,f)=>{x.font=f;const z=[];let l='';for(const w of t.replace(/\u00ad/g,'').split(' ')){const n=l?l+' '+w:w;if(x.measureText(n).width>B&&l){z.push(l);l=w}else l=n}z.push(l);return z};
+ const F='Jost,Arial,sans-serif',T=[[$('titel'),700,82,86,14],[$('art'),400,36,46,34],...[...$('text').children].map(p=>[p,400,48,62,24]),[$('wunsch'),700,62,72,0]].map(([e,g,s,h,a])=>({f:`${g} ${s}px ${F}`,h,a,s,w:e===$('wunsch'),z:um(e.textContent,`${g} ${s}px ${F}`)}));
+ const kopf=120,hoch=Math.round(W*257/360),oben=kopf+hoch+58;c.width=W;c.height=oben+T.reduce((n,t)=>n+t.z.length*t.h+t.a,0)+26+70;
+ x.fillStyle=wand;x.fillRect(0,0,W,c.height);x.fillStyle='#17171c';x.textBaseline='alphabetic';x.font=`700 60px ${F}`;x.fillText(document.querySelector('h1').textContent,R,92);
+ const s=$('bild').cloneNode(true);s.setAttribute('xmlns','http://www.w3.org/2000/svg');s.setAttribute('width',W);s.setAttribute('height',hoch);
+ const im=new Image();await new Promise((ja,nein)=>{im.onload=ja;im.onerror=nein;im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(s))});x.drawImage(im,0,kopf,W,hoch);
+ let y=oben;x.fillStyle='#17171c';for(const t of T){if(t.w)y+=26;x.font=t.f;for(const z of t.z){x.fillText(z,R,y+t.s*.8);y+=t.h}y+=t.a}
+ return c}
+$('kop').onclick=async()=>{const k=$('kop');k.disabled=true;try{const c=await alsBild();$('fertigbild').src=c.toDataURL('image/png');$('fertigbild').alt='Stillleben: '+$('titel').textContent;
+  const b=await new Promise(r=>c.toBlob(r,'image/png'));datei=new File([b],'26-als-Stillleben.png',{type:'image/png'});
+  let t=false;try{t=!!navigator.canShare?.({files:[datei]})}catch{}$('senden').hidden=!t;$('laden').hidden=false;$('meld').textContent='Dein Bild ist fertig.';$('zeig').showModal();$('zeig').scrollTop=0}
+ catch{k.textContent='Das hat hier nicht geklappt. Ein Screenshot geht immer.'}k.disabled=false};
+$('senden').onclick=async()=>{try{await navigator.share({files:[datei]})}catch(e){if(e?.name!=='AbortError'){$('senden').hidden=true;$('meld').textContent='Teilen ist hier gesperrt. Bild gedrückt halten oder Screenshot machen.'}}};
+$('laden').onclick=()=>{const l=document.createElement('a');l.href=URL.createObjectURL(datei);l.download=datei.name;document.body.append(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(l.href),9000)};
+$('zu').onclick=()=>$('zeig').close();$('zeig').onclick=e=>{if(e.target===$('zeig'))$('zeig').close()};
+phase(da);
+}
+</script></body></html>
